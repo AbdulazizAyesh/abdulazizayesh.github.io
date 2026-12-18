@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abdulaziz Ayesh | AI Engineer &amp; Data Analyst</title>
-  <meta name="description" content="Abdulaziz Ayesh is an AI Engineer and Data Analyst based in Riyadh, Saudi Arabia, specializing in agentic AI, LLM integration, RAG, and production AI systems." />
+  <title>Abdulaziz Ayesh | AI Engineer</title>
+  <meta name="description" content="Abdulaziz Ayesh is an AI Engineer based in Riyadh, Saudi Arabia, specializing in agentic AI, LLM integration, RAG, and production AI systems." />
   <meta name="author" content="Abdulaziz Ayesh" />
   <meta name="keywords" content="Abdulaziz Ayesh, AI Engineer, AI Specialist, Data Analyst, Data Scientist, Agentic AI, LLM, RAG, MCP, LangGraph, Machine Learning, Deep Learning, Computer Vision, YOLO, Python, Riyadh, Saudi Arabia" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://abdulazizayesh.github.io/" />
 
   <!-- Open Graph / social preview -->
-  <meta property="og:title" content="Abdulaziz Ayesh | AI Engineer &amp; Data Analyst" />
-  <meta property="og:description" content="AI Engineer and Data Analyst based in Riyadh. Agentic AI, LLM integration, RAG, and production AI systems." />
+  <meta property="og:title" content="Abdulaziz Ayesh | AI Engineer" />
+  <meta property="og:description" content="AI Engineer based in Riyadh. Agentic AI, LLM integration, RAG, and production AI systems." />
   <meta property="og:type" content="profile" />
   <meta property="og:url" content="https://abdulazizayesh.github.io/" />
   <meta property="og:site_name" content="Abdulaziz Ayesh" />
@@ -20,16 +20,16 @@
   <meta property="og:image" content="https://abdulazizayesh.github.io/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Abdulaziz Ayesh, AI Engineer and Data Analyst" />
+  <meta property="og:image:alt" content="Abdulaziz Ayesh, AI Engineer" />
   <meta property="profile:first_name" content="Abdulaziz" />
   <meta property="profile:last_name" content="Ayesh" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Abdulaziz Ayesh | AI Engineer &amp; Data Analyst" />
-  <meta name="twitter:description" content="AI Engineer and Data Analyst based in Riyadh. Agentic AI, LLMs, RAG, and production AI systems." />
+  <meta name="twitter:title" content="Abdulaziz Ayesh | AI Engineer" />
+  <meta name="twitter:description" content="AI Engineer based in Riyadh. Agentic AI, LLMs, RAG, and production AI systems." />
   <meta name="twitter:image" content="https://abdulazizayesh.github.io/assets/og-image.png" />
-  <meta name="twitter:image:alt" content="Abdulaziz Ayesh, AI Engineer and Data Analyst" />
+  <meta name="twitter:image:alt" content="Abdulaziz Ayesh, AI Engineer" />
 
   <!-- Structured data: helps Google and AI assistants understand who you are -->
   <script type="application/ld+json">
@@ -39,8 +39,8 @@
     "name": "Abdulaziz Ayesh",
     "givenName": "Abdulaziz",
     "familyName": "Ayesh",
-    "jobTitle": ["AI Engineer", "Data Analyst"],
-    "description": "AI Engineer and Data Analyst specializing in agentic AI, LLM integration, RAG, computer vision, and production AI systems.",
+    "jobTitle": "AI Engineer",
+    "description": "AI Engineer specializing in agentic AI, LLM integration, RAG, computer vision, and production AI systems.",
     "image": "https://abdulazizayesh.github.io/assets/og-image.png",
     "email": "mailto:Abdulaziz.M.Ayesh@gmail.com",
     "telephone": "+966565766895",
@@ -117,10 +117,28 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Background glow layers -->
+  <!-- Intro boot loader -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro__inner">
+      <div class="intro__logo">&gt;_</div>
+      <div class="intro__lines" id="introLines"></div>
+      <div class="intro__bar"><span id="introBarFill"></span></div>
+      <div class="intro__pct" id="introPct">0%</div>
+    </div>
+  </div>
+
+  <!-- Scroll progress + custom cursor -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Background FX layers -->
+  <canvas class="neural-canvas" id="neural" aria-hidden="true"></canvas>
   <div class="bg-glow glow-1" aria-hidden="true"></div>
   <div class="bg-glow glow-2" aria-hidden="true"></div>
+  <div class="bg-glow glow-3" aria-hidden="true"></div>
   <div class="bg-grid" aria-hidden="true"></div>
+  <div class="fx-scanlines" aria-hidden="true"></div>
 
   <!-- Nav -->
   <header class="nav" id="nav">
@@ -143,18 +161,18 @@
   <section class="hero" id="top">
     <div class="hero__inner reveal">
       <h1 class="hero__name">Abdulaziz Ayesh</h1>
-      <h2 class="hero__role">AI Engineer <span class="sep">·</span> Data Analyst</h2>
+      <h2 class="hero__role">AI Engineer</h2>
       <p class="hero__pitch">
         Designing and shipping <strong>production AI applications</strong>: agentic systems,
         LLM integration, and the data analysis behind them. Currently building AI products
         at <strong>SahmAlgo</strong> in Riyadh.
       </p>
       <div class="hero__cta">
-        <a class="btn btn--primary" href="mailto:Abdulaziz.M.Ayesh@gmail.com">Email me</a>
-        <a class="btn btn--ghost" href="https://www.linkedin.com/in/abdulaziz-ayesh-9a3a60327" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn--primary" href="mailto:Abdulaziz.M.Ayesh@gmail.com"><svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6zm-2 0-8 5-8-5h16zm0 12H4V8l8 5 8-5v10z"/></svg>Email me</a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/abdulaziz-ayesh-9a3a60327" target="_blank" rel="noopener"><svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
         <a class="btn btn--ghost" href="https://github.com/AbdulazizAyesh" target="_blank" rel="noopener"><svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55 0-.27-.01-.98-.02-1.93-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.69.41.36.78 1.07.78 2.16 0 1.56-.02 2.82-.02 3.2 0 .31.21.67.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>GitHub</a>
         <a class="btn btn--ghost btn--wa" href="https://wa.me/966565766895" target="_blank" rel="noopener"><svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2z"/></svg>WhatsApp</a>
-        <a class="btn btn--ghost" href="assets/Abdulaziz_Ayesh_CV.pdf" download>Download CV</a>
+        <a class="btn btn--ghost" href="assets/Abdulaziz_Ayesh_CV.pdf" download><svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v8.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 1.4-1.42l2.3 2.3V4a1 1 0 0 1 1-1zM5 19a1 1 0 0 1 0-2h14a1 1 0 0 1 0 2H5z"/></svg>Download CV</a>
       </div>
       <p class="hero__meta"><span class="prompt">&gt;</span> Abdulaziz.M.Ayesh@gmail.com &nbsp;·&nbsp; +966 56 576 6895 &nbsp;·&nbsp; Riyadh, Saudi Arabia</p>
     </div>
@@ -575,11 +593,11 @@
         project, a collaboration, or just a conversation. My inbox is open.
       </p>
       <div class="contact__links">
-        <a class="btn btn--primary" href="mailto:Abdulaziz.M.Ayesh@gmail.com">Email me</a>
-        <a class="btn btn--ghost" href="https://www.linkedin.com/in/abdulaziz-ayesh-9a3a60327" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn--primary" href="mailto:Abdulaziz.M.Ayesh@gmail.com"><svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6zm-2 0-8 5-8-5h16zm0 12H4V8l8 5 8-5v10z"/></svg>Email me</a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/abdulaziz-ayesh-9a3a60327" target="_blank" rel="noopener"><svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
         <a class="btn btn--ghost" href="https://github.com/AbdulazizAyesh" target="_blank" rel="noopener"><svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55 0-.27-.01-.98-.02-1.93-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.69.41.36.78 1.07.78 2.16 0 1.56-.02 2.82-.02 3.2 0 .31.21.67.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>GitHub</a>
         <a class="btn btn--ghost btn--wa" href="https://wa.me/966565766895" target="_blank" rel="noopener"><svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2z"/></svg>WhatsApp</a>
-        <a class="btn btn--ghost" href="assets/Abdulaziz_Ayesh_CV.pdf" download>Download CV</a>
+        <a class="btn btn--ghost" href="assets/Abdulaziz_Ayesh_CV.pdf" download><svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v8.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 1.4-1.42l2.3 2.3V4a1 1 0 0 1 1-1zM5 19a1 1 0 0 1 0-2h14a1 1 0 0 1 0 2H5z"/></svg>Download CV</a>
       </div>
       <p class="contact__detail">Abdulaziz.M.Ayesh@gmail.com &nbsp;·&nbsp; +966 56 576 6895 &nbsp;·&nbsp; Riyadh, Saudi Arabia</p>
     </div>
